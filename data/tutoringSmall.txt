@@ -1,0 +1,7 @@
+Course|Tutor|Day|StartTime|DurationMinutes|StudentCount
+CS170|Alex Kim|Mon|10:00|60|3
+MATH125|Priya Shah|Mon|11:30|45|2
+BIO200|Alex Kim|Tue|09:00|60|1
+CS170|Jordan Lee|Wed|14:00|90|5
+PHIL101|Sam Rivera|Wed|15:30|60|0
+CS170|Alex Kim|Thu|10:00|60|4
